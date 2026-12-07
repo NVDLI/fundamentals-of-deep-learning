@@ -24,7 +24,6 @@ from each project's official repository.
 | pandas | 2.3.3 | BSD-3-Clause | https://github.com/pandas-dev/pandas |
 | sentencepiece | 0.2.1 | Apache-2.0 | https://github.com/google/sentencepiece |
 | sacremoses | 0.1.1 | MIT | https://github.com/alvations/sacremoses |
-| tables | 3.10.2 | BSD-3-Clause | https://github.com/PyTables/PyTables |
 | transformers | 5.17.0 | Apache-2.0 | https://github.com/huggingface/transformers |
 | testbook | 0.4.2 | BSD-3-Clause | https://github.com/nteract/testbook |
 | tqdm | 4.66.3 | MIT AND MPL-2.0 | https://github.com/tqdm/tqdm |
