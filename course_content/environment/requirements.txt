@@ -7,7 +7,6 @@ opencv-python==4.11.0.86
 pandas==2.3.3
 sentencepiece==0.2.1
 sacremoses==0.1.1
-tables==3.10.2
 transformers==5.17.0
 testbook==0.4.2
 tqdm==4.66.3
